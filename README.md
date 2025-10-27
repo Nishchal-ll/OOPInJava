@@ -42,3 +42,29 @@ Key OOP concepts included in this repository:
     - Useful for logically grouping classes that are only used in one place.
 
 ---
+
+## 🧠 Advanced Java Concepts 
+
+1. **Exception Handling**  
+   - Allows programs to handle runtime errors gracefully using `try`, `catch`, and `finally`.
+
+2. **File Handling**  
+   - Enables reading from and writing to files for data storage and retrieval.
+
+3. **Collections Framework**  
+   - Provides dynamic data structures like `ArrayList`, `HashMap`, and `HashSet` for managing data.
+
+4. **Multithreading**  
+   - Lets multiple parts of a program run concurrently to improve performance.
+
+5. **Lambda Expressions**  
+   - Offers a shorter way to define methods or functions inline for cleaner code.
+
+6. **Streams API**  
+   - Simplifies processing of collections using functional operations like `filter`, `map`, and `collect`.
+
+7. **Generics**  
+   - Allows writing reusable and type-safe code that works with any data type.
+
+8. **Serialization**  
+   - Converts objects into a byte stream to save or transfer them, and restores them later.
